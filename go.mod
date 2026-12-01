@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	cloud.google.com/go/storage v1.71.1
-	github.com/loggie/go-wide v0.0.0-20261129191221-4559b007716c
+	github.com/loggie/go-wide v0.1.0
 	go.opentelemetry.io/otel v1.47.0
 	go.opentelemetry.io/otel/sdk v1.47.0
 )

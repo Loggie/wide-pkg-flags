@@ -61,8 +61,8 @@ github.com/googleapis/enterprise-certificate-proxy v0.3.25 h1:n/6K8rCcoQQjGZ+o5i
 github.com/googleapis/enterprise-certificate-proxy v0.3.25/go.mod h1:hEjCmnoakQzv5ImLUp6alkY7XgLlNoAxwTXmhHHNIsI=
 github.com/googleapis/gax-go/v2 v2.27.0 h1:qe2iQOUzxb3fd6x6ewpIEixPQhJ+0Ihc/RRZhKA/2g0=
 github.com/googleapis/gax-go/v2 v2.27.0/go.mod h1:RofiqDw3ehcG4L0H1zO3D2Itpwd3/uS/7wdmbNDF1DE=
-github.com/loggie/go-wide v0.0.0-20261129191221-4559b007716c h1:n7oZXMnNTDR+i6eWw5/CX61EAg7IuwrT8Bqy5SGrS9s=
-github.com/loggie/go-wide v0.0.0-20261129191221-4559b007716c/go.mod h1:AiQ2ec6mem2Be5YIfNv6HIOEqbfrBExB7pq8o1YIkBE=
+github.com/loggie/go-wide v0.1.0 h1:H1LnK8hIAs8D38Jp+mRiuxcz7D83CLxPn/I76or7YcE=
+github.com/loggie/go-wide v0.1.0/go.mod h1:AiQ2ec6mem2Be5YIfNv6HIOEqbfrBExB7pq8o1YIkBE=
 github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 h1:GFCKgmp0tecUJ0sJuv4pzYCqS9+RGSn52M3FUwPs+uo=
 github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10/go.mod h1:t/avpk3KcrXxUnYOhZhMXJlSEyie6gQbtLq5NM3loB8=
 github.com/spiffe/go-spiffe/v2 v2.8.1 h1:eXZMLsu+3MLEPJyGJkolqtVrteZfQdUpOWj6LTiDl/E=
